@@ -6,7 +6,7 @@
 | Stores Occupancy Number  | Renter |
 | Stores Date  |  |
 
-### Renter
+### Entrant
 | Responsibility  | Collaborators |
 | ------------- | ------------- |
 | View Campsite  | List  |
