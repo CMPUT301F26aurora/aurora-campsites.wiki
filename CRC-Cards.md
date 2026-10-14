@@ -4,7 +4,7 @@
 | Stores Name  | List  |
 | Stores Pricing  | Owner  |
 | Stores Occupancy Number  | Entrant |
-| Stores Date  |  |
+| Stores Date  | Admin |
 
 ### Entrant
 | Responsibility  | Collaborators |
@@ -20,4 +20,12 @@
 | View Campsite  | List  |
 | Manage Campsite  | Campsite  |
 |  View Bookings | Entrant |
+|   | |
+
+### Lottery
+| Responsibility  | Collaborators |
+| ------------- | ------------- |
+| Contain Campsite List  | Admin  |
+| Contain Entrant List  | Campsite  |
+|  Pull Random Entrant | Entrant |
 |   |  |
