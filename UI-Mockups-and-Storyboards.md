@@ -8,6 +8,7 @@ Related User Stories: US 02.01.01, US 02.01.02
 
 ## Create Lottery
 <img width="318" height="380" alt="create 2026-10-17 20 07 15" src="https://github.com/user-attachments/assets/4239cdcf-c7d8-465c-8fb7-7b29525f3c02" />
+
 Related User Stories: US 02.04.01, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07
 
 ## Create Lottery Storyboard
