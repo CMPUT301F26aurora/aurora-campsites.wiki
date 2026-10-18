@@ -38,3 +38,18 @@
 | Browse Campsite | Campsite |
 | Browse Profile  | Entrant |
 |   |  |
+
+### Reservation
+| Responsibility  | Collaborators |
+| ------------- | ------------- |
+| Stores Booked Date | Entrant  |
+| Stores Booking Status  | Campsite  |
+|   |  |
+
+### Waitlist
+| Responsibility  | Collaborators |
+| ------------- | ------------- |
+| Stores Waitlist Entrant  | Entrant  |
+| Enforces Waitlist limit  | Campsite  |
+| Passes Entrants | Lottery |
+|   |  |
