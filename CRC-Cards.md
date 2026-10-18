@@ -29,3 +29,12 @@
 | Contain Entrant List  | Campsite  |
 |  Pull Random Entrant | Entrant |
 |   |  |
+
+### Admin
+| Responsibility  | Collaborators |
+| ------------- | ------------- |
+| Remove Campsite | Campsite  |
+| Remove Profile  | Entrant  |
+| Browse Campsite | Campsite |
+| Browse Profile  | Entrant |
+|   |  |
