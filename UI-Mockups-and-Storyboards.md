@@ -16,3 +16,8 @@ Related User Stories: US 02.04.01, US 02.04.03, US 02.04.04, US 02.04.05, US 02.
 <img width="833" height="359" alt="lottery" src="https://github.com/user-attachments/assets/71c701f4-565a-4311-aadc-16e95dd4d354" />
 
 Related User Stories: US 02.04.01, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07
+
+## My Campsites / Manage Campsite Storyboard
+<img width="859" height="345" alt="campsite" src="https://github.com/user-attachments/assets/1bccf044-3bf1-4d20-980e-584f770da4d7" />
+
+Related User Stories: US 02.03.01, US 02.01.04, US 02.01.03
