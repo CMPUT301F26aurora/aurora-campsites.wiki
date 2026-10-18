@@ -3,7 +3,8 @@
 Related User Stories: US 02.01.01, US 02.01.02
 
 ## Register Campsite Storyboard
-<img width="619" height="243" alt="2026-10-17 19 32 58" src="https://github.com/user-attachments/assets/fb76af1e-6e19-4ef9-8627-207fa8f4cea0" />
+<img width="850" height="323" alt="Register" src="https://github.com/user-attachments/assets/c4a07fae-acec-4684-ab3b-c4f58e6dc4d9" />
+
 Related User Stories: US 02.01.01, US 02.01.02
 
 ## Create Lottery
@@ -12,5 +13,6 @@ Related User Stories: US 02.01.01, US 02.01.02
 Related User Stories: US 02.04.01, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07
 
 ## Create Lottery Storyboard
-<img width="541" height="232" alt="2026-10-17 20 05 02" src="https://github.com/user-attachments/assets/0d08918e-494f-4388-952f-e071fc5023ae" />
+<img width="833" height="359" alt="lottery" src="https://github.com/user-attachments/assets/71c701f4-565a-4311-aadc-16e95dd4d354" />
+
 Related User Stories: US 02.04.01, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07
