@@ -21,3 +21,8 @@ Related User Stories: US 02.04.01, US 02.04.03, US 02.04.04, US 02.04.05, US 02.
 <img width="859" height="345" alt="campsite" src="https://github.com/user-attachments/assets/1bccf044-3bf1-4d20-980e-584f770da4d7" />
 
 Related User Stories: US 02.03.01, US 02.01.04, US 02.01.03
+
+## Edit Campsite - Save Changes Storyboard
+<img width="692" height="438" alt="saved campsite" src="https://github.com/user-attachments/assets/fc38f97c-4855-4a56-ae11-9bfa9d33f59d" />
+
+Related User Stories: US 02.01.03
