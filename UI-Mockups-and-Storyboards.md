@@ -54,3 +54,7 @@ Related User Stories: US 02.08.01
 ## Send Notifications Storyboard
 <img width="707" height="417" alt="Send Notification" src="https://github.com/user-attachments/assets/14df9130-73e7-4937-85d5-5fd1cc9d60f2" />
 Related User Stories: US 02.10.01
+
+## View Sent Notifications
+<img width="339" height="442" alt="Sent Notifications 2" src="https://github.com/user-attachments/assets/461c43b4-4a33-4d8c-b4ec-0792c350f0e4" />
+Related User Stories: US 02.10.02
