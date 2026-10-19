@@ -61,5 +61,8 @@ Related User Stories: US 02.10.02
 
 ## Message User Storyboard
 <img width="745" height="452" alt="Click Send Message" src="https://github.com/user-attachments/assets/f8fd922b-293c-4126-b686-b371315d88aa" />
-
 Related User Stories: US 02.12.01
+
+## Campsite Rules Confirmation Storyboard
+<img width="725" height="430" alt="Check Rules Agreement" src="https://github.com/user-attachments/assets/7d86955e-0f50-460e-99b0-51eee3350e1a" />
+Related User Stories: US 02.11.01
