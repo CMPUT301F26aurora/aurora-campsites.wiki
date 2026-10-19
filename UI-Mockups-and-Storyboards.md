@@ -50,3 +50,7 @@ Related User Stories: US 02.07.02, US 02.07.03
 ## Reject Reservation Storyboard
 <img width="692" height="430" alt="Click Reject Reservation" src="https://github.com/user-attachments/assets/ef13020c-3a91-4b9b-a2c8-c49f652efe1d" />
 Related User Stories: US 02.08.01
+
+## Send Notifications Storyboard
+<img width="707" height="417" alt="Send Notification" src="https://github.com/user-attachments/assets/14df9130-73e7-4937-85d5-5fd1cc9d60f2" />
+Related User Stories: US 02.10.01
