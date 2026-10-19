@@ -31,3 +31,8 @@ Related User Stories: US 02.01.03
 <img width="541" height="337" alt="campsite QR code" src="https://github.com/user-attachments/assets/a1a266bc-fb75-4397-a10a-426112ba9198" />
 
 Related User Stories: US 02.02.01
+
+## Manage Lottery / View Waitlist Storyboard
+<img width="588" height="373" alt="check view waitlist" src="https://github.com/user-attachments/assets/4b682505-f6bf-4b80-9b99-4ad6450358fb" />
+
+Related User Stories: US 02.04.06, US 02.09.01
