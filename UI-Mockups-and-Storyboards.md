@@ -26,3 +26,8 @@ Related User Stories: US 02.03.01, US 02.01.04, US 02.01.03
 <img width="692" height="438" alt="saved campsite" src="https://github.com/user-attachments/assets/fc38f97c-4855-4a56-ae11-9bfa9d33f59d" />
 
 Related User Stories: US 02.01.03
+
+## Campsite QR Code Storyboard
+<img width="541" height="337" alt="campsite QR code" src="https://github.com/user-attachments/assets/a1a266bc-fb75-4397-a10a-426112ba9198" />
+
+Related User Stories: US 02.02.01
