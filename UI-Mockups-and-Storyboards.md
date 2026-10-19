@@ -66,3 +66,7 @@ Related User Stories: US 02.12.01
 ## Campsite Rules Confirmation Storyboard
 <img width="725" height="430" alt="Check Rules Agreement" src="https://github.com/user-attachments/assets/7d86955e-0f50-460e-99b0-51eee3350e1a" />
 Related User Stories: US 02.11.01
+
+## Multiple Campsites Lottery Storyboard
+<img width="651" height="413" alt="Click Create Lottery" src="https://github.com/user-attachments/assets/76f41de7-f828-4be0-b416-ac3d16ec3b49" />
+Related User Stories: US 02.04.02
