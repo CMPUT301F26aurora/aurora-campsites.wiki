@@ -46,3 +46,7 @@ Related User Stories: US 02.07.01, US 02.06.01
 <img width="814" height="480" alt="Cancelled Reservations" src="https://github.com/user-attachments/assets/41f0f952-c5a4-475f-b8fb-3228185bcc02" />
 
 Related User Stories: US 02.07.02, US 02.07.03
+
+## Reject Reservation Storyboard
+<img width="692" height="430" alt="Click Reject Reservation" src="https://github.com/user-attachments/assets/ef13020c-3a91-4b9b-a2c8-c49f652efe1d" />
+Related User Stories: US 02.08.01
