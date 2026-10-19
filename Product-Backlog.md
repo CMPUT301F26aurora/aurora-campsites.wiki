@@ -26,16 +26,16 @@
 | US 02.04.03 | As a campsite owner, I want to set a registration period. | 3 | Medium | yes| 
 | US 02.04.04 | As a campsite owner, I want to set a booking period. | 3 | Medium | yes| 
 | US 02.04.05 | As a campsite owner, I want to set the number of lottery winners. | 2 | Low |yes | 
-| US 02.04.06 | As a campsite owner, I want to update my campsite lottery listing. | 3 | Medium | |
-| US 02.04.07 | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. | 3 | Medium | |
-| US 02.05.01 | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 8 | High | |
-| US 02.06.01 | As a campsite owner, I want to view the currently booked dates for my campsite. | 5 | Medium | |
-| US 02.07.01 | As a campsite owner, I want to view a list of active reservations. | 3 | Low | |
-| US 02.07.02 | As a campsite owner, I want to view a list of past reservations. | 3 | Low | |
-| US 02.07.03 | As a campsite owner, I want to view a list of cancelled reservations. | 3 | Low | |
-| US 02.08.01 | As a campsite owner, I want to reject a reservation. | 5 | Medium | |
-| US 02.09.01 | As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery. | 3 | Low | |
-| US 02.10.01 | As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery. | 5 | High | |
-| US 02.10.02 | As a campsite owner, I want to view a list of all notifications I have sent. | 3 | Low | |
-| US 02.11.01 | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation. | 3 | Medium | |
-| US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite. | 5 | Medium | |
+| US 02.04.06 | As a campsite owner, I want to update my campsite lottery listing. | 3 | Medium | no|
+| US 02.04.07 | As a campsite owner, I want to optionally set a capacity for my lottery waitlist. | 3 | Medium | no|
+| US 02.05.01 | As a campsite owner, I want the system to automatically draw winners after the registration period ends. | 8 | High |no |
+| US 02.06.01 | As a campsite owner, I want to view the currently booked dates for my campsite. | 5 | Medium |no |
+| US 02.07.01 | As a campsite owner, I want to view a list of active reservations. | 3 | Low | no|
+| US 02.07.02 | As a campsite owner, I want to view a list of past reservations. | 3 | Low |no |
+| US 02.07.03 | As a campsite owner, I want to view a list of cancelled reservations. | 3 | Low | no|
+| US 02.08.01 | As a campsite owner, I want to reject a reservation. | 5 | Medium | no|
+| US 02.09.01 | As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery. | 3 | Low | no|
+| US 02.10.01 | As a campsite owner, I want to send notifications to entrants who have joined the waitlist for my campsite lottery. | 5 | High | no|
+| US 02.10.02 | As a campsite owner, I want to view a list of all notifications I have sent. | 3 | Low | no|
+| US 02.11.01 | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation. | 3 | Medium |no |
+| US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite. | 5 | Medium |no |
