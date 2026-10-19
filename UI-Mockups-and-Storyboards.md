@@ -36,3 +36,8 @@ Related User Stories: US 02.02.01
 <img width="588" height="373" alt="check view waitlist" src="https://github.com/user-attachments/assets/4b682505-f6bf-4b80-9b99-4ad6450358fb" />
 
 Related User Stories: US 02.04.06, US 02.09.01
+
+## Active Reservations / View Booked Dates Storyboard
+<img width="767" height="472" alt="book dates" src="https://github.com/user-attachments/assets/be2f472b-c491-4990-937c-0fca04ed73a1" />
+
+Related User Stories: US 02.07.01, US 02.06.01
