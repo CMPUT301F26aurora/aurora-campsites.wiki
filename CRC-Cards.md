@@ -20,7 +20,6 @@
 | View Campsite  | List  |
 | Manage Campsite  | Campsite  |
 |  View Bookings | Entrant |
-|   | |
 
 ### Lottery
 | Responsibility  | Collaborators |
@@ -28,7 +27,6 @@
 | Contain Campsite List  | Admin  |
 | Contain Entrant List  | Campsite  |
 |  Pull Random Entrant | Entrant |
-|   |  |
 
 ### Admin
 | Responsibility  | Collaborators |
@@ -37,14 +35,15 @@
 | Remove Profile  | Entrant  |
 | Browse Campsite | Campsite |
 | Browse Profile  | Entrant |
-|   |  |
+| Review notification and message logs| Notification  |
+| Enforces policy guidelines | Owner |
+| Remove violating users | Entrant |
 
 ### Reservation
 | Responsibility  | Collaborators |
 | ------------- | ------------- |
 | Stores Booked Date | Entrant  |
 | Stores Booking Status  | Campsite  |
-|   |  |
 
 ### Waitlist
 | Responsibility  | Collaborators |
@@ -52,14 +51,12 @@
 | Stores Waitlist Entrant  | Entrant  |
 | Enforces Waitlist limit  | Campsite  |
 | Passes Entrants | Lottery |
-|   |  |
 
 ### Image
 | Responsibility  | Collaborators |
 | ------------- | ------------- |
 | Stores images of Campsites  | Campsite  |
 | Allows browsing and removal  | Admin  |
-|   |  |
 
 ### Notification
 | Responsibility  | Collaborators |
@@ -67,4 +64,3 @@
 | Stores Notification details | Entrant  |
 | Tracks messages  | Owner  |
 | Maintain notification/message logs | Admin |
-|   |  |
