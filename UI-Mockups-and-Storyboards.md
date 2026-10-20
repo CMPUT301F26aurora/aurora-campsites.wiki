@@ -97,7 +97,7 @@ Related User Stories: US 02.05.01
 <details>
 <summary>Admin UI Workflow</summary>
 
-###User Stories: 
+### User Stories: 
 
 US 03.01.01 - Remove Registered Campsites
 
@@ -119,7 +119,7 @@ US 03.11.01 - Switch Roles
 
 US 03.12.01 - Review Message Logs
 
-###UI Diagram
+### UI Diagram
 
 <img src="https://github.com/user-attachments/assets/fac3045d-402d-4734-9e48-9341896d2d60" width="700" alt="Admin UI Workflow">
 
