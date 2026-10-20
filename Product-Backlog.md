@@ -52,3 +52,6 @@
 | US 02.10.02 | As a campsite owner, I want to view a list of all notifications I have sent. | 3 | Low | no|
 | US 02.11.01 | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation. | 3 | Medium |no |
 | US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite. | 5 | Medium |no |
+| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
+| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
+| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
