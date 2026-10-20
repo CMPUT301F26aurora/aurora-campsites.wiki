@@ -125,9 +125,7 @@ Related User Stories: US 02.05.01
 ![Switch Roles](IMAGE_URL_HERE)
 
 ### US 03.12.01 - Review Message Logs
-![Review Message Logs](IMAGE_URL_HERE)
 
-
-<img src="https://github.com/user-attachments/assets/3261ebd2-9388-4071-98d0-420b6efc462c" width=="700">
+<img src="https://github.com/user-attachments/assets/3261ebd2-9388-4071-98d0-420b6efc462c" width="700">
 
 </details>
