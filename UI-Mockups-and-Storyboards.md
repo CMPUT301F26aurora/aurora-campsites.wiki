@@ -1,17 +1,20 @@
 <details open>
-  <summary><b>User/Entrant Workflow</b></summary>
+  <summary><b>User/Entrant UI Workflow</b></summary>
   <br/>
   <p align="left">
     <img src="https://github.com/user-attachments/assets/e4b8ddaa-7bec-4734-9189-d7d6c8c5129f" "width=100%"/>
    <img src="https://github.com/user-attachments/assets/abef072a-69ac-4fd4-ba7b-8bd0785c8e6d" width=100%/>
     <img src="https://github.com/user-attachments/assets/09654553-ad8e-4e1c-bd58-a7cfa2da5089" width=100%/>
+    <img src="https://github.com/user-attachments/assets/75a4746f-0629-4d4a-afc3-56b22be71b52" width=100%/>
+    <img src="https://github.com/user-attachments/assets/412e7e7d-510a-46ff-9331-84f890c7291c"/>
+     <img src="https://github.com/user-attachments/assets/36b445a8-d685-4bd6-adaf-24d5107fb69d"/>
 
-
-
+Link to source-image: https://github.com/CMPUT301F26aurora/aurora-campsites/blob/main/doc/user_workflow.png
   </p>
 </details>
 
-
+<details open>
+<summary><b>Campsite Owner UI Workflow</b></summary>
 ## Register Campsite
 <img width="700" height="840" alt="Android Medium - 1" src="https://github.com/user-attachments/assets/99240b46-bc5c-4855-9d3f-3eb88fcf08ef" />
 Related User Stories: US 02.01.01, US 02.01.02
@@ -88,3 +91,10 @@ Related User Stories: US 02.04.02
 ## Automatically Draw Winners Storyboard
 <img width="726" height="421" alt="Registration Period Ends — Automatic Draw" src="https://github.com/user-attachments/assets/6ffb1688-5dd5-4616-96fc-8210a45d6c48" />
 Related User Stories: US 02.05.01
+</details>
+
+<details open>
+  <summary><b>📦Admin UI Workflow</b></summary>
+
+
+</details>
