@@ -97,35 +97,27 @@ Related User Stories: US 02.05.01
 <details>
 <summary>Admin UI Workflow</summary>
 
+User Stories: 
+
 ### US 03.01.01 - Remove Registered Campsites
-![Remove Registered Campsites](IMAGE_URL_HERE)
 
 ### US 03.02.01 - Remove Profiles
-![Remove Profiles](IMAGE_URL_HERE)
 
 ### US 03.03.01 - Remove Images
-![Remove Images](IMAGE_URL_HERE)
 
 ### US 03.04.01 - Browse Campsites
-![Browse Campsites](IMAGE_URL_HERE)
 
 ### US 03.05.01 - Browse Profiles
-![Browse Profiles](IMAGE_URL_HERE)
 
 ### US 03.06.01 - Browse Uploaded Images
-![Browse Uploaded Images](IMAGE_URL_HERE)
 
 ### US 03.07.01 - Remove Campsite Owners
-![Remove Campsite Owners](IMAGE_URL_HERE)
 
 ### US 03.08.01 - Review Notification Logs
-![Review Notification Logs](IMAGE_URL_HERE)
 
 ### US 03.11.01 - Switch Roles
-![Switch Roles](IMAGE_URL_HERE)
 
 ### US 03.12.01 - Review Message Logs
-
 
 <img src="https://github.com/user-attachments/assets/fac3045d-402d-4734-9e48-9341896d2d60" width="700" alt="Admin UI Workflow">
 
