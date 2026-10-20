@@ -16,6 +16,18 @@
 | US 01.04.02 | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. | | | |
 | US 01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.| | | |
 | US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
+| US 01.05.02 | As an entrant, I want to receive reservation by notification or downloadable CSV. | | | |
+| US 01.06.01 | As an entrant, I want to view a list of my active reservations. | | | |
+| US 01.06.02 | As an entrant, I want to view a list of my past reservations. | | | |
+| US 01.07.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
+| US 01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. | | | |
+| US 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | | | |
+| US 01.08.01 | As an entrant, I want to delete my profile. | | | |
+| US 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | | | |
+| US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | | | |
+| US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | | | |
+| US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | | | |
+| US 01.13.01 | As an entrant, I want to give a rating for a campsite. | | | |
 | US 02.01.01 | As a campsite owner, I want to register my campsite with the app. | 3 | Low |yes |
 | US 02.01.02 | As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags. | 5 | Medium | yes|
 | US 02.01.03 | As a campsite owner, I want to update details about my campsite. | 3 | Low |yes | 
