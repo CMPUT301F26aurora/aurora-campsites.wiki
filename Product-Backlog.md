@@ -24,9 +24,9 @@
 | US 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | 1 | Low |yes|
 | US 01.08.01 | As an entrant, I want to delete my profile. | 1 | Medium | yes |
 | US 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | 3 | High | no |
-| US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | 1 | Low | yes |
+| US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | 1 | Low | no |
 | US 01.11.01 | As an entrant, I want to see the app policy and guidelines. | 1 | Low | yes |
-| US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | 8 | Medium | yes |
+| US 01.12.01 | As an entrant, I want to view campsite details by scanning the promotional QR code. | 8 | Medium | no |
 | US 01.13.01 | As an entrant, I want to give a rating for a campsite. | 3 | Medium | yes |
 | US 02.01.01 | As a campsite owner, I want to register my campsite with the app. | 3 | Low |yes |
 | US 02.01.02 | As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags. | 5 | Medium | yes|
