@@ -53,3 +53,18 @@
 | Enforces Waitlist limit  | Campsite  |
 | Passes Entrants | Lottery |
 |   |  |
+
+### Image
+| Responsibility  | Collaborators |
+| ------------- | ------------- |
+| Stores images of Campsites  | Campsite  |
+| Allows browsing and removal  | Admin  |
+|   |  |
+
+### Notification
+| Responsibility  | Collaborators |
+| ------------- | ------------- |
+| Stores Notification details | Entrant  |
+| Tracks messages  | Owner  |
+| Maintain notification/message logs | Admin |
+|   |  |
