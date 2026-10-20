@@ -14,7 +14,7 @@
 | US 01.03.02 | As an entrant, I want to receive a notification when I lose the campsite lottery. | 3 | Medium |no|
 | US 01.04.01 | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. | 3 | Medium |yes|
 | US 01.04.02 | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. | 5 | High | no |
-| US 01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.| 3 | Medium | |
+| US 01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.| 3 | Medium |no|
 | US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | 1 | Low |yes|
 | US 01.05.02 | As an entrant, I want to receive reservation by notification or downloadable CSV. | 3 | Medium |no|
 | US 01.06.01 | As an entrant, I want to view a list of my active reservations. | 3 | Low | no |
