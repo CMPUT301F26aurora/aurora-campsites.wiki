@@ -1,6 +1,11 @@
 ## User Pages
-<img width="1644" height="748" alt="image" src="https://github.com/user-attachments/assets/65b20879-cfa7-4488-9b0e-89f8dba8ef62" />
-
+<details open>
+  <summary><b>📱 Entrant Workflow: Campsite Search & Details</b></summary>
+  <br/>
+  <p align="center">
+    <img src="https://github.com/user-attachments/assets/65b20879-cfa7-4488-9b0e-89f8dba8ef62" width="100%"/>
+  </p>
+</details>
 
 
 ## Register Campsite
