@@ -1,6 +1,5 @@
-## User Pages
 <details open>
-  <summary><b>📱 Entrant Workflow: Campsite Search & Details</b></summary>
+  <summary><b>User/Entrant Workflow</b></summary>
   <br/>
   <p align="center">
     <img src="https://github.com/user-attachments/assets/65b20879-cfa7-4488-9b0e-89f8dba8ef62" width="100%"/>
