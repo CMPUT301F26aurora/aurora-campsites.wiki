@@ -54,11 +54,11 @@
 | US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite. | 5 | Medium |no |
 | US 03.01.01 | As an admin, I want to remove registered campsites. | 3 | Medium | yes |
 | US 03.02.01 | As an admin, I want to remove profiles. | 3 | Medium | yes  |
-| US 03.03.01 | As an admin, I want to remove images. | 3 | Medium | |
+| US 03.03.01 | As an admin, I want to remove images. | 3 | Medium | no |
 | US 03.04.01 | As an admin, I want to browse campsites. | 2 | Low | yes |
 | US 03.05.01 | As an admin, I want to browse profiles. | 2 | Low| yes |
-| US 03.06.01 | As an admin, I want to browse uploaded images so I can remove them if necessary. | 3 | Medium | |
-| US 03.07.01 | As an admin, I want to remove campsite owners that violate app policy. | 3 | Medium | |
-| US 03.08.01 | As an admin, I want to review logs of all notifications. | 2 | Low | |
-| US 03.11.01 | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 5 | High | |
-| US 03.12.01 | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 2 | Low | |
+| US 03.06.01 | As an admin, I want to browse uploaded images so I can remove them if necessary. | 3 | Medium | no |
+| US 03.07.01 | As an admin, I want to remove campsite owners that violate app policy. | 3 | Medium | no |
+| US 03.08.01 | As an admin, I want to review logs of all notifications. | 2 | Low | no |
+| US 03.11.01 | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | 5 | High | no |
+| US 03.12.01 | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | 2 | Low | no |
