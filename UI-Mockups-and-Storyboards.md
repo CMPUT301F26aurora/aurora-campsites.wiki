@@ -126,7 +126,8 @@ Related User Stories: US 02.05.01
 
 ### US 03.12.01 - Review Message Logs
 ![Review Message Logs](IMAGE_URL_HERE)
-<img width="4210" height="5669" alt="Frame_UI_1" src="https://github.com/user-attachments/assets/0d6babbb-ebea-4821-bd8c-e9cd65f6093d" />
 
+
+<img width="4210" height="905" alt="Frame 1 (3)" src="https://github.com/user-attachments/assets/3261ebd2-9388-4071-98d0-420b6efc462c" />
 
 </details>
