@@ -52,9 +52,13 @@
 | US 02.10.02 | As a campsite owner, I want to view a list of all notifications I have sent. | 3 | Low | no|
 | US 02.11.01 | As a campsite owner, I want entrants to confirm that they have read the campsite rules and policies before confirming their reservation. | 3 | Medium |no |
 | US 02.12.01 | As a campsite owner, I want to message a user who is reserving my campsite. | 5 | Medium |no |
-| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
-| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
-| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
-| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
-| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
-| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
+| US 03.01.01 | As an admin, I want to remove registered campsites. | | | |
+| US 03.02.01 | As an admin, I want to remove profiles. | | | |
+| US 03.03.01 | As an admin, I want to remove images. | | | |
+| US 03.04.01 | As an admin, I want to browse campsites. | | | |
+| US 03.05.01 | As an admin, I want to browse profiles. | | | |
+| US 03.06.01 | As an admin, I want to browse uploaded images so I can remove them if necessary. | | | |
+| US 03.07.01 | As an admin, I want to remove campsite owners that violate app policy. | | | |
+| US 03.08.01 | As an admin, I want to review logs of all notifications. | | | |
+| US 03.11.01 | As an admin, I should be able to be a campsite owner and/or entrant with my admin profile. | | | |
+| US 03.12.01 | As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite. | | | |
