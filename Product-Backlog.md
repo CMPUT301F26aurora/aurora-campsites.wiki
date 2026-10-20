@@ -32,7 +32,7 @@
 | US 02.01.02 | As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags. | 5 | Medium | yes|
 | US 02.01.03 | As a campsite owner, I want to update details about my campsite. | 3 | Low |yes | 
 | US 02.01.04 | As a campsite owner, I want to view details of my campsite. | 2 | Low |yes | 
-| US 02.02.01 | As a campsite owner, I want the system to generate a unique QR code that links to the campsite details. | 5 | Medium | yes|
+| US 02.02.01 | As a campsite owner, I want the system to generate a unique QR code that links to the campsite details. | 5 | Medium | no|
 | US 02.03.01 | As a campsite owner, I want to view a list of my campsites. | 3 | Low |yes | 
 | US 02.04.01 | As a campsite owner, I want to list my campsite in a lottery for a certain period. | 5 | Medium |yes | 
 | US 02.04.02 | As a campsite owner, I want be able to list multiple campsites in a lottery for a certain period. | 8 | High |no | 
