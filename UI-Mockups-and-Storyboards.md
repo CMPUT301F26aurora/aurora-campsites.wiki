@@ -2,7 +2,7 @@
   <summary><b>User/Entrant Workflow</b></summary>
   <br/>
   <p align="center">
-    <img width="1864" height="703" alt="image" src="https://github.com/user-attachments/assets/3937eb92-ab03-4539-9185-80db68347caa" />
+    <img src="https://github.com/user-attachments/assets/3937eb92-ab03-4539-9185-80db68347caa" "width=100%"/>
   </p>
 </details>
 
