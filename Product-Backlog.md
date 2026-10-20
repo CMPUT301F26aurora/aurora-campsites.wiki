@@ -15,6 +15,7 @@
 | US 01.04.01 | As an entrant, if I win the lottery, I want to see available dates that I can reserve the campsite for. | | | |
 | US 01.04.02 | As an entrant, if I win a multiple campsite lottery, I want to choose which campsite to reserve and which dates I want. | | | |
 | US 01.04.03 | As an entrant, if I win the lottery, I want to decline a reservation if I changed my mind or if none of the remaining dates work for me.| | | |
+| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
 | US 02.01.01 | As a campsite owner, I want to register my campsite with the app. | 3 | Low |yes |
 | US 02.01.02 | As a campsite owner, I want to provide campsite details including name, location, description (amenities), maximum occupancy, map location, optional image, and tags. | 5 | Medium | yes|
 | US 02.01.03 | As a campsite owner, I want to update details about my campsite. | 3 | Low |yes | 
