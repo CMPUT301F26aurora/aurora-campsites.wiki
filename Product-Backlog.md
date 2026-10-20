@@ -55,3 +55,6 @@
 | US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
 | US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
 | US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
+| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
+| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
+| US 01.05.01 | As an entrant, I want to receive confirmation of my campsite reservation. | | | |
