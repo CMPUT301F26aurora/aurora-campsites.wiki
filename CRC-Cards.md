@@ -55,7 +55,7 @@
 ### Image
 | Responsibility  | Collaborators |
 | ------------- | ------------- |
-| Stores images of Campsites  | Campsite  |
+| Stores images  | Campsite  |
 | Allows browsing and removal  | Admin  |
 
 ### Notification
