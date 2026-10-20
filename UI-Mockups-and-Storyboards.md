@@ -126,6 +126,7 @@ Related User Stories: US 02.05.01
 
 ### US 03.12.01 - Review Message Logs
 
-<img src="https://github.com/user-attachments/assets/3261ebd2-9388-4071-98d0-420b6efc462c" width="700">
+
+<img src="https://github.com/user-attachments/assets/fac3045d-402d-4734-9e48-9341896d2d60" width="700" alt="Admin UI Workflow">
 
 </details>
