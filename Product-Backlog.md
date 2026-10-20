@@ -20,8 +20,8 @@
 | US 01.06.01 | As an entrant, I want to view a list of my active reservations. | 3 | Low | |
 | US 01.06.02 | As an entrant, I want to view a list of my past reservations. | 1 | Low | |
 | US 01.07.01 | As an entrant, I want to receive confirmation of my campsite reservation. | 3 | Medium | |
-| US 01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. | Low | 1 | |
-| US 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | Low | 1 | |
+| US 01.07.02 | As an entrant, I want to receive confirmation of my campsite cancellation by notification or downloadable CSV. | 1 | Low | |
+| US 01.07.03 | As an entrant, I want to update my personal information, such as name, email, and phone number, on my profile. | 1 | Low | |
 | US 01.08.01 | As an entrant, I want to delete my profile. | 1 | Medium | yes |
 | US 01.09.01 | As an entrant, I want to be identified by my device, so that I do not have to use a username and password. | 3 | High | |
 | US 01.10.01 | As an entrant, I want to opt out of receiving notifications. | 1 | Low | yes |
