@@ -11,8 +11,8 @@
 | ------------- | ------------- |
 | View Campsite  | List  |
 | Book Campsite  | Campsite  |
-| Search for Campsite  |  |
-| Enter Lottery  |  |
+| Search for Campsite  | Campsite |
+| Enter Lottery  | Lottery |
 
 ### Owner
 | Responsibility  | Collaborators |
