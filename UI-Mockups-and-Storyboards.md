@@ -128,6 +128,6 @@ Related User Stories: US 02.05.01
 ![Review Message Logs](IMAGE_URL_HERE)
 
 
-<img width="339" height="442" alt="Frame 1 (3)" src="https://github.com/user-attachments/assets/3261ebd2-9388-4071-98d0-420b6efc462c" />
+<img src="https://github.com/user-attachments/assets/3261ebd2-9388-4071-98d0-420b6efc462c" width=="700">
 
 </details>
