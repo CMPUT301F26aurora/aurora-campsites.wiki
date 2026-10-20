@@ -94,7 +94,22 @@ Related User Stories: US 02.05.01
 </details>
 
 <details open>
-  <summary><b>📦Admin UI Workflow</b></summary>
+<summary>📦 Admin UI Workflow</summary>
 
+### US 03.07.01 - Remove Campsite Owners
+
+![Remove Campsite Owners](image-url)
+
+### US 03.08.01 - Notification Logs
+
+![Notification Logs](image-url)
+
+### US 03.11.01 - Switch Roles
+
+![Switch Roles](image-url)
+
+### US 03.12.01 - Message Logs
+
+![Message Logs](image-url)
 
 </details>
