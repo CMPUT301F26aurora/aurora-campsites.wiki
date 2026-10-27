@@ -28,7 +28,7 @@
 | ------------- | ------------- |
 | Contain Campsite List  | Admin  |
 | Contain Entrant List  | Campsite  |
-|  Pull Random Entrant | Entrant |
+| Selects Random Winning Entrant from Waitlist | Entrant, Waitlist |
 
 ### Admin
 | Responsibility  | Collaborators |
@@ -50,8 +50,8 @@
 ### Waitlist
 | Responsibility  | Collaborators |
 | ------------- | ------------- |
-| Stores Waitlist Entrant  | Entrant  |
-| Enforces Waitlist limit  | Campsite  |
+| Manages active entrant list | Entrant  |
+| Enforces max waitlist capacity limit | Campsite  |
 | Passes Entrants | Lottery |
 
 ### Image
