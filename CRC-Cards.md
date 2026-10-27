@@ -4,7 +4,9 @@
 | Stores Name  | List  |
 | Stores Pricing  | Owner  |
 | Stores Occupancy Number  | Entrant |
-| Stores Date  | Admin |
+| Stores Available Date  | Admin |
+| Stores Reserved Date  | Reservation |
+| Verifies Date Availability | Entrant |
 
 ### Entrant
 | Responsibility  | Collaborators |
